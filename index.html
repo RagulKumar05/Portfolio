@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ragul Kumar H | Information Technology Student &amp; Aspiring Software Developer</title>
+  <meta name="description" content="Interactive 3D developer portfolio of Ragul Kumar H — Pre final year Information Technology student building AI-enabled and data-driven software prototypes with Python, Java, SQL, YOLOv8, OpenCV, EasyOCR, SQLite, React, Node.js, and Express.">
+  <meta name="author" content="Ragul Kumar H">
+  <meta property="og:title" content="Ragul Kumar H | Developer Portfolio">
+  <meta property="og:description" content="Information Technology Student | Aspiring Software Developer. Explore interactive sections for About Me, Skills, Projects, Education, Professional Development, and Contact.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23172B4D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%235BC0F8' font-family='system-ui, sans-serif' font-weight='700' font-size='26'%3ERK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-scene="home">
+  <a class="skip-link" href="#spatial-viewport">Skip to main content</a>
+
+  <!-- Persistent Top Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#/" class="brand" data-route="home" aria-label="Ragul Kumar H Home">
+        <span class="brand-mark" aria-hidden="true">RK</span>
+        <span class="brand-name">Ragul Kumar H</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#/" class="nav-link active" data-route="home">Home</a></li>
+          <li><a href="#/about" class="nav-link" data-route="about">About Me</a></li>
+          <li><a href="#/skills" class="nav-link" data-route="skills">Skills</a></li>
+          <li><a href="#/projects" class="nav-link" data-route="projects">Projects</a></li>
+          <li><a href="#/education" class="nav-link" data-route="education">Education</a></li>
+          <li><a href="#/professional-development" class="nav-link" data-route="professional-development">Professional Development</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a
+            href="assets/resume/Ragul_Kumar_Resume.pdf"
+            download="Ragul_Kumar_Resume.pdf"
+            class="btn btn-nav-resume"
+            aria-label="Download Resume PDF"
+          >
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+          <a href="#/contact" class="btn btn-nav-contact nav-link" data-route="contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Consistent 3D Spatial Backdrop -->
+  <div class="spatial-backdrop" aria-hidden="true">
+    <canvas id="spatial-canvas" class="spatial-canvas"></canvas>
+    <div class="spatial-aura spatial-aura-one"></div>
+    <div class="spatial-aura spatial-aura-two"></div>
+    <div class="spatial-grid-floor"></div>
+  </div>
+
+  <!-- Full-Screen 3D Section Viewport -->
+  <main id="spatial-viewport" class="spatial-viewport">
+    <!-- ====================================================================
+         SCENE 0: HOME (Main 3D Hub)
+         ==================================================================== -->
+    <section
+      id="scene-home"
+      class="scene scene-home is-active"
+      data-scene="home"
+      aria-labelledby="home-title"
+    >
+      <div class="scene-inner container home-stage">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-greeting">HELLO, I'M</p>
+            <h1 id="home-title" class="hero-title">RAGUL KUMAR H</h1>
+            <p class="hero-subtitle">
+              Information Technology Student <span class="divider-pipe" aria-hidden="true">|</span> Aspiring Software Developer
+            </p>
+            <p class="hero-summary">
+              Pre final year Information Technology student with hands-on project experience building AI-enabled and data-driven software prototypes. Skilled in Python, Java, SQL, and technologies including YOLOv8, OpenCV, EasyOCR, SQLite, React, Node.js, and Express. Interested in translating real-world problems into practical software solutions through rapid prototyping, data integration, and iterative improvement.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#/projects" class="btn btn-primary" data-route="projects">
+                <span>View My Projects</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a
+                href="assets/resume/Ragul_Kumar_Resume.pdf"
+                download="Ragul_Kumar_Resume.pdf"
+                class="btn btn-secondary"
+              >
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+            </div>
+
+            <div class="hero-socials" aria-label="Social Profiles">
+              <a
+                href="https://github.com/RagulKumar05"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="Ragul Kumar H on GitHub"
+              >
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://linkedin.com/ragulkumar-harikrishnan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="Ragul Kumar H on LinkedIn"
+              >
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="profile-frame">
+              <div class="profile-ring" aria-hidden="true"></div>
+              <div class="profile-orbit" aria-hidden="true"></div>
+              <div class="profile-image-wrap">
+                <img
+                  src="assets/images/profile.jpg"
+                  alt="Ragul Kumar H profile image"
+                  class="profile-image"
+                  width="300"
+                  height="300"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Space Dock -->
+        <div class="portal-dock" aria-label="Portfolio Spaces">
+          <a href="#/about" class="portal-tile" data-route="about">
+            <span class="portal-index">01</span>
+            <span class="portal-title">About Me</span>
+            <span class="portal-sub">Summary &amp; B.Tech. Overview</span>
+          </a>
+          <a href="#/skills" class="portal-tile" data-route="skills">
+            <span class="portal-index">02</span>
+            <span class="portal-title">Skills</span>
+            <span class="portal-sub">7 Technical Categories</span>
+          </a>
+          <a href="#/projects" class="portal-tile" data-route="projects">
+            <span class="portal-index">03</span>
+            <span class="portal-title">Projects</span>
+            <span class="portal-sub">REWISE, SolarFlareAI &amp; Helmet CV</span>
+          </a>
+          <a href="#/education" class="portal-tile" data-route="education">
+            <span class="portal-index">04</span>
+            <span class="portal-title">Education</span>
+            <span class="portal-sub">Academic Pathway</span>
+          </a>
+          <a href="#/professional-development" class="portal-tile" data-route="professional-development">
+            <span class="portal-index">05</span>
+            <span class="portal-title">Prof. Dev</span>
+            <span class="portal-sub">Fellowship, Workshop &amp; Languages</span>
+          </a>
+          <a href="#/contact" class="portal-tile portal-tile-accent" data-route="contact">
+            <span class="portal-index">06</span>
+            <span class="portal-title">Contact</span>
+            <span class="portal-sub">Email, LinkedIn &amp; GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 1: ABOUT ME (Split 3D Stage)
+         ==================================================================== -->
+    <section
+      id="scene-about"
+      class="scene scene-about"
+      data-scene="about"
+      aria-labelledby="about-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">01 / About Me</span>
+        </div>
+
+        <div class="scene-header">
+          <span class="section-kicker">Profile &amp; Academic Overview</span>
+          <h2 id="about-title" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-stage-grid">
+          <article class="card depth-card about-main-panel">
+            <div class="card-badge">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span>Professional Summary</span>
+            </div>
+            <p class="about-lead">
+              Pre final year Information Technology student with hands-on project experience building AI-enabled and data-driven software prototypes. Skilled in Python, Java, SQL, and technologies including YOLOv8, OpenCV, EasyOCR, SQLite, React, Node.js, and Express. Interested in translating real-world problems into practical software solutions through rapid prototyping, data integration, and iterative improvement.
+            </p>
+            <div class="about-focus-strip" aria-label="Highlighted Technologies from Summary">
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">SQL</span>
+              <span class="skill-badge">YOLOv8</span>
+              <span class="skill-badge">OpenCV</span>
+              <span class="skill-badge">EasyOCR</span>
+              <span class="skill-badge">SQLite</span>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">Node.js</span>
+              <span class="skill-badge">Express</span>
+            </div>
+          </article>
+
+          <div class="about-side-stack">
+            <article class="card depth-card about-edu-panel">
+              <div class="card-badge">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Education Summary</span>
+              </div>
+              <h3 class="edu-school">V.S.B College of Engineering Technical Campus, Coimbatore</h3>
+              <p class="edu-degree">B.Tech. in Information Technology</p>
+              <div class="edu-meta-row">
+                <span class="meta-chip"><strong>CGPA:</strong> 8.64</span>
+                <span class="meta-chip"><strong>Duration:</strong> 2024–2028</span>
+              </div>
+            </article>
+
+            <article class="card depth-card about-lang-panel">
+              <div class="card-badge">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m5 8 6 6"></path>
+                  <path d="m4 14 6-6 2-3"></path>
+                  <path d="M2 5h12"></path>
+                  <path d="M7 2h1"></path>
+                  <path d="m22 22-5-10-5 10"></path>
+                  <path d="M14 18h6"></path>
+                </svg>
+                <span>Languages</span>
+              </div>
+              <div class="language-pills">
+                <span class="language-pill">Tamil</span>
+                <span class="language-pill">English</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="scene-footer-nav">
+          <a href="#/" class="btn btn-secondary btn-sm" data-route="home">&larr; Home</a>
+          <a href="#/skills" class="btn btn-primary btn-sm" data-route="skills">Next: Skills &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 2: SKILLS (Interactive 3D Skills Matrix)
+         ==================================================================== -->
+    <section
+      id="scene-skills"
+      class="scene scene-skills"
+      data-scene="skills"
+      aria-labelledby="skills-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">02 / Technical Skills</span>
+        </div>
+
+        <div class="scene-header">
+          <span class="section-kicker">Interactive Matrix</span>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-filter-bar" role="tablist" aria-label="Filter skill categories">
+          <button type="button" class="filter-pill is-active" data-skill-filter="all" role="tab" aria-selected="true">All Categories</button>
+          <button type="button" class="filter-pill" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-pill" data-skill-filter="ai" role="tab" aria-selected="false">AI / Computer Vision</button>
+          <button type="button" class="filter-pill" data-skill-filter="web" role="tab" aria-selected="false">Backend / Web</button>
+          <button type="button" class="filter-pill" data-skill-filter="databases" role="tab" aria-selected="false">Databases</button>
+          <button type="button" class="filter-pill" data-skill-filter="tools" role="tab" aria-selected="false">Tools</button>
+          <button type="button" class="filter-pill" data-skill-filter="concepts" role="tab" aria-selected="false">Core Concepts</button>
+          <button type="button" class="filter-pill" data-skill-filter="os" role="tab" aria-selected="false">Operating Systems</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="card depth-card skill-card" data-skill-cat="programming">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Python</li>
+              <li class="skill-badge">Java</li>
+              <li class="skill-badge">C (Basic)</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="ai">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12h3a3 3 0 0 1 3 3v1"></path>
+                  <path d="M12 2a4 4 0 0 0-4 4c0 1.5.8 2.8 2 3.5V12H7a3 3 0 0 0-3 3v1"></path>
+                  <circle cx="4" cy="19" r="2"></circle>
+                  <circle cx="12" cy="19" r="2"></circle>
+                  <circle cx="20" cy="19" r="2"></circle>
+                  <line x1="12" y1="12" x2="12" y2="17"></line>
+                </svg>
+              </span>
+              <h3>AI / Computer Vision</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Machine Learning fundamentals</li>
+              <li class="skill-badge">YOLOv8</li>
+              <li class="skill-badge">OpenCV</li>
+              <li class="skill-badge">EasyOCR</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="web">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <h3>Backend / Web</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Node.js</li>
+              <li class="skill-badge">Express</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">REST-style API development</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="databases">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">SQL</li>
+              <li class="skill-badge">SQLite</li>
+              <li class="skill-badge">JSON-based data storage</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="tools">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Git</li>
+              <li class="skill-badge">GitHub</li>
+              <li class="skill-badge">Visual Studio Code</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="concepts">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </span>
+              <h3>Core Concepts</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Object-Oriented Programming</li>
+              <li class="skill-badge">DBMS</li>
+              <li class="skill-badge">Problem-solving</li>
+            </ul>
+          </article>
+
+          <article class="card depth-card skill-card" data-skill-cat="os">
+            <div class="skill-card-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h3>Operating Systems</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-badge">Windows</li>
+              <li class="skill-badge">macOS</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="scene-footer-nav">
+          <a href="#/about" class="btn btn-secondary btn-sm" data-route="about">&larr; About Me</a>
+          <a href="#/projects" class="btn btn-primary btn-sm" data-route="projects">Next: Projects &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 3: PROJECTS (Dedicated 3D Project Environment)
+         ==================================================================== -->
+    <section
+      id="scene-projects"
+      class="scene scene-projects"
+      data-scene="projects"
+      aria-labelledby="projects-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">03 / Software Projects</span>
+        </div>
+
+        <div class="scene-header projects-header-row">
+          <div>
+            <span class="section-kicker">3D Project Showcase</span>
+            <h2 id="projects-title" class="section-title">Software Projects</h2>
+          </div>
+
+          <div class="project-deck-controls" aria-label="Project Switcher">
+            <button type="button" class="deck-pill is-active" data-project-index="0">01 REWISE</button>
+            <button type="button" class="deck-pill" data-project-index="1">02 SolarFlareAI</button>
+            <button type="button" class="deck-pill" data-project-index="2">03 Helmet CV</button>
+          </div>
+        </div>
+
+        <div class="project-stage-wrapper">
+          <div class="projects-3d-deck" id="projects-3d-deck">
+            <!-- Project 1: REWISE -->
+            <article class="card project-deck-card is-focused" data-project-card="0">
+              <div class="project-deck-illustration project-deck-illustration-media">
+                <img
+                  src="assets/images/rewise.jpg"
+                  alt="REWISE architecture diagram illustrating Proven Solutions flowing through a Context-Aware Adaptation Engine to produce a tailored local deployment"
+                  class="project-deck-img"
+                >
+              </div>
+              <div class="project-deck-body">
+                <span class="project-num">Project 01 / 03</span>
+                <h3 class="project-title">REWISE – Context-Aware Adaptation of Proven Solutions</h3>
+                <ul class="project-points">
+                  <li>Built a decision-support prototype that helps adapt proven solutions to a new organization's local context rather than generating a solution from scratch.</li>
+                  <li>Implemented a workflow covering problem definition, context capture, solution matching, gap comparison, adaptation recommendations, action planning, and feedback.</li>
+                  <li>Developed backend services for matching, context comparison, adaptation, and action-plan generation, with a local fallback when AI service access is unavailable.</li>
+                </ul>
+                <div class="project-tech" aria-label="Technologies used">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Vite</span>
+                  <span class="tech-tag">Tailwind CSS</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">Express</span>
+                  <span class="tech-tag">Gemini API</span>
+                  <span class="tech-tag">JSON</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: SolarFlareAI -->
+            <article class="card project-deck-card" data-project-card="1">
+              <div class="project-deck-illustration project-deck-illustration-media">
+                <img
+                  src="assets/images/solarflareai.jpg"
+                  alt="SolarFlareAI architecture diagram showing Aditya-L1 SoLEXS Soft X-Ray and HEL1OS Hard X-Ray data flowing into an AI Forecasting Engine for flare nowcasting"
+                  class="project-deck-img"
+                >
+              </div>
+              <div class="project-deck-body">
+                <span class="project-num">Project 02 / 03</span>
+                <h3 class="project-title">SolarFlareAI – AI-Based Solar Flare Forecasting and Nowcasting</h3>
+                <ul class="project-points">
+                  <li>Developed an AI-based application concept to forecast and nowcast solar flares using Aditya-L1 Soft and Hard X-ray data.</li>
+                  <li>Applied data preprocessing and machine-learning techniques to analyze historical solar activity and generate predictions.</li>
+                  <li>Participated in ISRO Hackathon 2025 with this project.</li>
+                </ul>
+                <div class="project-tech" aria-label="Technologies used">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Machine Learning</span>
+                  <span class="tech-tag">Pandas</span>
+                  <span class="tech-tag">NumPy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Helmet Violation Detection System -->
+            <article class="card project-deck-card" data-project-card="2">
+              <div class="project-deck-illustration project-deck-illustration-media">
+                <img
+                  src="assets/images/helmet-detection.jpg"
+                  alt="Helmet Violation Detection System workflow showing traffic video feed analysis with YOLO object detection, license plate cropping, and violation alert generation"
+                  class="project-deck-img"
+                >
+              </div>
+              <div class="project-deck-body">
+                <span class="project-num">Project 03 / 03</span>
+                <h3 class="project-title">Helmet Violation Detection System</h3>
+                <ul class="project-points">
+                  <li>Developed a prototype to detect helmet violations in uploaded traffic videos.</li>
+                  <li>Used YOLOv8 for helmet detection, EasyOCR for number-plate recognition, and SQLite to store violation records.</li>
+                  <li>Automated evidence capture and PDF report generation to reduce manual documentation effort.</li>
+                </ul>
+                <div class="project-tech" aria-label="Technologies used">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">YOLOv8</span>
+                  <span class="tech-tag">OpenCV</span>
+                  <span class="tech-tag">EasyOCR</span>
+                  <span class="tech-tag">SQLite</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-stepper">
+            <button type="button" class="btn btn-secondary btn-sm" id="prev-project-btn">
+              &larr; Previous Project
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" id="next-project-btn">
+              Next Project &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div class="scene-footer-nav">
+          <a href="#/skills" class="btn btn-secondary btn-sm" data-route="skills">&larr; Skills</a>
+          <a href="#/education" class="btn btn-primary btn-sm" data-route="education">Next: Education &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 4: EDUCATION (Dedicated 3D Academic Pathway)
+         ==================================================================== -->
+    <section
+      id="scene-education"
+      class="scene scene-education"
+      data-scene="education"
+      aria-labelledby="education-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">04 / Education</span>
+        </div>
+
+        <div class="scene-header">
+          <span class="section-kicker">Academic Background</span>
+          <h2 id="education-title" class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-3d-pathway">
+          <article class="card depth-card edu-step-card edu-step-primary">
+            <div class="edu-step-top">
+              <span class="timeline-period">2024–2028</span>
+              <span class="edu-score-pill">CGPA: 8.64</span>
+            </div>
+            <div class="edu-step-icon-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="timeline-heading">V.S.B College of Engineering Technical Campus, Coimbatore</h3>
+                <p class="timeline-subheading">B.Tech. in Information Technology</p>
+              </div>
+            </div>
+          </article>
+
+          <div class="edu-connector" aria-hidden="true">
+            <span class="edu-connector-line"></span>
+          </div>
+
+          <article class="card depth-card edu-step-card">
+            <div class="edu-step-top">
+              <span class="timeline-period">Higher Secondary</span>
+              <span class="edu-score-pill">78.5%</span>
+            </div>
+            <div class="edu-step-icon-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="timeline-heading">Mani Higher Secondary School</h3>
+                <p class="timeline-subheading">HSC – Computer Science</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="scene-footer-nav">
+          <a href="#/projects" class="btn btn-secondary btn-sm" data-route="projects">&larr; Projects</a>
+          <a href="#/professional-development" class="btn btn-primary btn-sm" data-route="professional-development">Next: Professional Development &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 5: PROFESSIONAL DEVELOPMENT & LANGUAGES
+         ==================================================================== -->
+    <section
+      id="scene-professional-development"
+      class="scene scene-dev"
+      data-scene="professional-development"
+      aria-labelledby="dev-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">05 / Professional Development</span>
+        </div>
+
+        <div class="scene-header">
+          <span class="section-kicker">Workshops &amp; Programs</span>
+          <h2 id="dev-title" class="section-title">Professional Development</h2>
+        </div>
+
+        <div class="dev-grid">
+          <article class="card depth-card dev-card">
+            <div class="dev-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Emerging Leaders Fellowship</h3>
+                <p class="dev-org">Ananta Aspen Centre</p>
+              </div>
+            </div>
+            <p class="dev-desc">One-week leadership development program.</p>
+          </article>
+
+          <article class="card depth-card dev-card">
+            <div class="dev-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </span>
+              <div>
+                <h3>AI for All</h3>
+                <p class="dev-org">Team Everest</p>
+              </div>
+            </div>
+            <p class="dev-desc">One-day Artificial Intelligence workshop.</p>
+          </article>
+        </div>
+
+        <div class="languages-block">
+          <div class="card depth-card languages-inner">
+            <div class="languages-label">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 8 6 6"></path>
+                  <path d="m4 14 6-6 2-3"></path>
+                  <path d="M2 5h12"></path>
+                  <path d="M7 2h1"></path>
+                  <path d="m22 22-5-10-5 10"></path>
+                  <path d="M14 18h6"></path>
+                </svg>
+              </span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="language-pills">
+              <li class="language-pill">Tamil</li>
+              <li class="language-pill">English</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="scene-footer-nav">
+          <a href="#/education" class="btn btn-secondary btn-sm" data-route="education">&larr; Education</a>
+          <a href="#/contact" class="btn btn-primary btn-sm" data-route="contact">Next: Contact &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SCENE 6: CONTACT (Dedicated 3D Connect Portal)
+         ==================================================================== -->
+    <section
+      id="scene-contact"
+      class="scene scene-contact"
+      data-scene="contact"
+      aria-labelledby="contact-title"
+      hidden
+    >
+      <div class="scene-inner container">
+        <div class="scene-topbar">
+          <div class="scene-nav-controls">
+            <button type="button" class="btn-back" data-action="back" aria-label="Go back">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <a href="#/" class="btn-home" data-route="home">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </a>
+          </div>
+          <span class="scene-badge">06 / Contact</span>
+        </div>
+
+        <div class="scene-header">
+          <span class="section-kicker">Get In Touch</span>
+          <h2 id="contact-title" class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card depth-card contact-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </span>
+            <h3>Email</h3>
+            <a href="mailto:ragulkumar5112006@gmail.com" class="contact-link">
+              ragulkumar5112006@gmail.com
+            </a>
+            <button
+              type="button"
+              class="copy-btn"
+              id="copy-email-btn"
+              data-email="ragulkumar5112006@gmail.com"
+            >
+              Copy email
+            </button>
+          </div>
+
+          <a
+            href="https://linkedin.com/ragulkumar-harikrishnan"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card depth-card contact-card contact-card-link"
+          >
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+            </span>
+            <h3>LinkedIn</h3>
+            <span class="contact-link">linkedin.com/ragulkumar-harikrishnan</span>
+          </a>
+
+          <a
+            href="https://github.com/RagulKumar05"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card depth-card contact-card contact-card-link"
+          >
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+            </span>
+            <h3>GitHub</h3>
+            <span class="contact-link">github.com/RagulKumar05</span>
+          </a>
+        </div>
+
+        <footer class="stage-footer">
+          <div class="stage-footer-identity">
+            <p class="stage-footer-name">Ragul Kumar H</p>
+            <p class="stage-footer-role">Information Technology Student | Aspiring Software Developer</p>
+          </div>
+          <div class="stage-footer-links">
+            <a href="https://github.com/RagulKumar05" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/ragulkumar-harikrishnan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:ragulkumar5112006@gmail.com">Email</a>
+          </div>
+          <p class="stage-footer-copy">&copy; 2026 Ragul Kumar H. All rights reserved.</p>
+        </footer>
+
+        <div class="scene-footer-nav">
+          <a href="#/professional-development" class="btn btn-secondary btn-sm" data-route="professional-development">&larr; Professional Development</a>
+          <a href="#/" class="btn btn-primary btn-sm" data-route="home">Return Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
